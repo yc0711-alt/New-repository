@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>14주차 실습 2</title>
+</head>
+<body>
+  <!--
+  실습 2 · 응용
+
+  문제: 배포 후 CSS와 이미지가 안 뜨는 아래 코드를 고치세요. 문제는 경로가 루트(/)로 시작하는 것과 파일명 대소문자입니다. 실제 파일명은 style.css와 logo.png입니다.
+  힌트: GitHub Pages의 리포 하위 주소에서는 /로 시작하는 경로가 사이트 루트를 가리켜 파일을 못 찾습니다.
+  꼭 들어가야 하는 것: href="style.css"|href="./style.css"  logo.png  about.html
+  -->
+  <head>
+    <link rel="stylesheet" href="/Style.css">
+  </head>
+  <body>
+    <img src="/images/Logo.PNG" alt="로고">
+    <a href="/about.html">소개</a>
+  </body>
+</body>
+</html>
